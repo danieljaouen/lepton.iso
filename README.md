@@ -8,8 +8,8 @@ Elixir. Website: <https://trylepton.app/> · Documentation:
 | | |
 |---|---|
 | File | `lepton.iso` (121.6 MB, UEFI, aarch64, hybrid CD/disk image) |
-| SHA-256 | `cdefd3b43b814edc7d969ecbed62d2b136434f8d809c31cf2d281f5d52a4ca6f` |
-| Built from | danieljaouen/lepton @ `7b14222` (Linux 6.18.65, Erlang/OTP 29.1.3, Elixir 1.20.5) |
+| SHA-256 | `58243ec9cbf1cdbd7de0e0a3bb9248666505480979ed6a3f1532ae30551b8c06` |
+| Built from | danieljaouen/lepton @ `8b77f7d` (Linux 6.18.65, Erlang/OTP 29.1.3, Elixir 1.20.5) |
 
 The ISO is attached to this repository's
 [Releases](https://github.com/danieljaouen/lepton.iso/releases); every release is
