@@ -7,9 +7,9 @@ Elixir. Website: <https://trylepton.app/> · Documentation:
 
 | | |
 |---|---|
-| File | `lepton.iso` (184.4 MB, UEFI, aarch64, hybrid CD/disk image) |
-| SHA-256 | `6e5d70590a8271871372b1d9e40befd1e66c5b2301cd45942e54b53b7098d50d` |
-| Built from | danieljaouen/lepton @ `868fc6d` (Linux 7.3.9, Erlang/OTP 29.2, Elixir 1.20.5) |
+| File | `lepton.iso` (184.5 MB, UEFI, aarch64, hybrid CD/disk image) |
+| SHA-256 | `eb354d11e1b097e8efd695f868917eff740f25f4afd2d106990e013636efcaad` |
+| Built from | danieljaouen/lepton @ `9109895` (Linux 7.3.9, Erlang/OTP 29.2, Elixir 1.20.5) |
 
 The ISO is attached to this repository's
 [Releases](https://github.com/danieljaouen/lepton.iso/releases); every release is
